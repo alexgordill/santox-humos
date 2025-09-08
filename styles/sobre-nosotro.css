@@ -1,0 +1,62 @@
+
+
+  .about-us {
+    padding: 60px 20px;
+    background: #020c12;
+    background: #020c12;
+    background: #020017;
+    background: linear-gradient(50deg,rgba(2, 0, 23, 1) 65%, rgba(5, 5, 66, 1) 100%, rgba(8, 8, 71, 1) 100%);
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+
+  .about-us .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .about-content {
+    text-align: center;
+  }
+
+  .about-content h1 {
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 20px;
+  }
+
+  .about-content p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+
+  
+  .about-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  
+  @media (min-width: 768px) {
+    .about-us .container {
+      flex-direction: row;
+      text-align: left;
+    }
+
+    .about-content {
+      text-align: left;
+      flex: 1;
+    }
+
+    .about-image {
+      flex: 1;
+      text-align: right;
+    }
+  }
