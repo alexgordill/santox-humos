@@ -15,7 +15,7 @@ buttons.forEach(button => {
 
         // Mostramos la alerta de SweetAlert2
         Swal.fire({
-            title: '¡Añadido al Carrito!',
+            title: '¡tu vapo ya se Añadio al Carrito!',
             text: 'Tu producto se ha agregado correctamente.',
             icon: 'success',
             confirmButtonText: 'Genial'
